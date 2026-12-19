@@ -1,0 +1,1 @@
+Las fotos que subas desde el panel se guardan dentro de datos.json. Esta carpeta es opcional.

@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "config": {
+    "puntos": {
+      "exacto": 5,
+      "correcto": 3,
+      "fallo": 0
+    },
+    "logros": {
+      "primerDisparo": 1,
+      "centenario": 100,
+      "enLlamas": 30,
+      "francotirador": 25,
+      "elite": 3,
+      "remontada": 3,
+      "imparable": 50,
+      "monarca": 1,
+      "milenario": 1000,
+      "campeon": 1,
+      "bicampeon": 2,
+      "inmortal": 3
+    }
+  },
+  "temporada": "Temporada 1",
+  "actualizado": "",
+  "participantes": [],
+  "temporadas": [],
+  "jornadas": []
+}

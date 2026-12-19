@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>LA TRIBUNA</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="img/logo.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700;800&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/estilos.css"></head><body>
+<header><img src="img/logo.png" alt="Logo de LA TRIBUNA"><b class="d">LA TRIBUNA</b>
+<nav id="nav"><button data-s="inicio" class="on">Inicio</button><button data-s="clas">Clasificación</button><button data-s="fama">Salón de la Fama</button></nav></header>
+<main>
+<section id="inicio" class="on">
+ <div class="hero"><div class="beams"><i style="left:12%;--r:-14deg"></i><i style="left:46%;--r:6deg"></i><i style="left:78%;--r:16deg"></i></div>
+  <div class="hero-in"><div><h1 class="d">LA<br>TRIBUNA</h1><p>La competición de pronósticos de la comunidad. Cada marcador cuenta.</p><span class="temp" id="temp"></span></div>
+  <img class="logo-big" src="img/logo.png" alt="Logo original de LA TRIBUNA"></div></div>
+ <div class="stats" id="stats"></div>
+ <h2 class="d">El podio</h2><div class="pod" id="pod"></div>
+ <p class="upd" id="upd"></p>
+</section>
+<section id="clas"><h2 class="d">Clasificación</h2>
+ <table><thead><tr><th>Pos.</th><th>Participante</th><th class="h">ME</th><th class="h">RC</th><th class="h">F</th><th>Efectividad</th><th>Puntos</th></tr></thead><tbody id="tb"></tbody></table>
+ <p class="rule">ME: marcadores exactos (5 pts) · RC: resultados correctos (3 pts) · F: fallados (0 pts). Toca un participante para ver su perfil.</p></section>
+<section id="fama"><h2 class="d">Salón de la Fama</h2>
+ <div class="tabs" id="tabs"><button data-t="camp" class="on d">Campeones</button><button data-t="rec" class="d">Récords</button><button data-t="logr" class="d">Logros</button></div>
+ <div class="tp on" id="camp"></div><div class="tp" id="rec"></div>
+ <div class="tp" id="logr"><select id="sel" aria-label="Participante"></select><div style="margin-top:22px" class="d"><span id="cnt" style="font-size:30px;font-weight:700"></span></div><div class="prog"><u id="pg"></u></div><div id="cats"></div><div class="cd det" id="det" style="display:none"></div></div>
+</section></main>
+<div class="ov" id="ov"><div class="mod" id="mod" style="position:relative"></div></div>
+<script src="js/app.js"></script></body></html>
