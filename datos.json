@@ -1,29 +1,170 @@
 {
-  "version": 1,
-  "config": {
-    "puntos": {
-      "exacto": 5,
-      "correcto": 3,
-      "fallo": 0
-    },
-    "logros": {
-      "primerDisparo": 1,
-      "centenario": 100,
-      "enLlamas": 30,
-      "francotirador": 25,
-      "elite": 3,
-      "remontada": 3,
-      "imparable": 50,
-      "monarca": 1,
-      "milenario": 1000,
-      "campeon": 1,
-      "bicampeon": 2,
-      "inmortal": 3
-    }
+ "participantes": [
+  {
+   "id": "peppt1d",
+   "nombre": "Ney",
+   "foto": "",
+   "ingreso": "2026-10-27",
+   "hist": 0
   },
-  "temporada": "Temporada 1",
-  "actualizado": "",
-  "participantes": [],
-  "temporadas": [],
-  "jornadas": []
+  {
+   "id": "pf6ah70",
+   "nombre": "Fab",
+   "foto": "",
+   "ingreso": "2026-10-27",
+   "hist": 0
+  },
+  {
+   "id": "p984ja1",
+   "nombre": "Pedrito",
+   "foto": "",
+   "ingreso": "2026-10-27",
+   "hist": 0
+  },
+  {
+   "id": "p08sagn",
+   "nombre": "Oscar",
+   "foto": "",
+   "ingreso": "2026-10-28",
+   "hist": 0
+  },
+  {
+   "id": "pqdlt0c",
+   "nombre": "Yam",
+   "foto": "",
+   "ingreso": "2026-10-28",
+   "hist": 0
+  },
+  {
+   "id": "p5p31ip",
+   "nombre": "Sebastian (A)",
+   "foto": "",
+   "ingreso": "2026-10-30",
+   "hist": 0
+  },
+  {
+   "id": "pmnr3uk",
+   "nombre": "Joako",
+   "foto": "",
+   "ingreso": "2026-10-30",
+   "hist": 0
+  },
+  {
+   "id": "pqtbjbj",
+   "nombre": "Joey",
+   "foto": "",
+   "ingreso": "2026-10-31",
+   "hist": 0
+  },
+  {
+   "id": "pf82ksg",
+   "nombre": "Juancho",
+   "foto": "",
+   "ingreso": "2026-12-11",
+   "hist": 0
+  },
+  {
+   "id": "ph0mqxb",
+   "nombre": "Gael",
+   "foto": "",
+   "ingreso": "2026-11-28",
+   "hist": 0
+  },
+  {
+   "id": "pjnle5m",
+   "nombre": "Juan Npc",
+   "foto": "",
+   "ingreso": "2026-11-12",
+   "hist": 0
+  },
+  {
+   "id": "pcxijz3",
+   "nombre": "Alexis",
+   "foto": "",
+   "ingreso": "2026-11-26",
+   "hist": 0
+  },
+  {
+   "id": "pm6txww",
+   "nombre": "Fabian",
+   "foto": "",
+   "ingreso": "2026-11-27",
+   "hist": 0
+  },
+  {
+   "id": "px4s5g7",
+   "nombre": "Angello",
+   "foto": "",
+   "ingreso": "2026-12-05",
+   "hist": 0
+  },
+  {
+   "id": "pzxfd5a",
+   "nombre": "Emilio",
+   "foto": "",
+   "ingreso": "2026-11-12",
+   "hist": 0
+  },
+  {
+   "id": "pfkn50n",
+   "nombre": "Agu",
+   "foto": "",
+   "ingreso": "2026-11-15",
+   "hist": 0
+  }
+ ],
+ "jornadas": [
+  {
+   "n": 1,
+   "fecha": "2026-12-19",
+   "partidos": 10,
+   "r": {
+    "peppt1d": [
+     3,
+     1,
+     0
+    ],
+    "p984ja1": [
+     0,
+     1,
+     0
+    ],
+    "pf6ah70": [
+     1,
+     0,
+     0
+    ],
+    "pmnr3uk": [
+     0,
+     5,
+     0
+    ]
+   }
+  }
+ ],
+ "temporadas": [],
+ "temporada": "Temporada 1",
+ "actualizado": "2026-12-19",
+ "version": 1,
+ "config": {
+  "puntos": {
+   "exacto": 5,
+   "correcto": 3,
+   "fallo": 0
+  },
+  "logros": {
+   "primerDisparo": 3,
+   "centenario": 100,
+   "enLlamas": 40,
+   "francotirador": 30,
+   "elite": 3,
+   "remontada": 3,
+   "imparable": 60,
+   "monarca": 1,
+   "milenario": 1000,
+   "campeon": 1,
+   "bicampeon": 2,
+   "inmortal": 3
+  }
+ }
 }
